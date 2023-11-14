@@ -15,6 +15,8 @@ When the client wants to display a message on the screen, it sends the following
 `{"type": "show", "value": "Hello World"}` 💬 <br><br><br>
 
 # Server to Client 📨
+### Message on connect:
+  {"type": "conexion"} 🌐
 
 ...
 
